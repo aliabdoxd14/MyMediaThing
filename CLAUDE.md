@@ -8,7 +8,7 @@ AIOStreams is a Stremio "super-addon" that aggregates results from many upstream
 
 Requires Node `>=24` and pnpm `>=11` (enforced in root `package.json` engines).
 
-## Commands
+## Commands\
 
 All commands run from the repo root. The repo is a pnpm workspace with packages under `packages/*`.
 
